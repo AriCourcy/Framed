@@ -1,0 +1,24 @@
+<div id="album" class="photo-container">
+  <% if @photos.any? %>
+    <img id="slideshow-image" src="<%= url_for(@photos.sample.image) %>" />
+  <% end %>
+</div>
+
+<script>
+  const photos = [
+    <% @photos.each do |p| %>
+      "<%= url_for(p.image) %>",
+    <% end %>
+  ];
+
+  let imgElement = document.getElementById("slideshow-image");
+
+  function showRandomPhoto() {
+    if (photos.length === 0) return;
+    const randomIndex = Math.floor(Math.random() * photos.length);
+    imgElement.src = photos[randomIndex];
+  }
+
+  setInterval(showRandomPhoto, 10000);
+</script>
+
