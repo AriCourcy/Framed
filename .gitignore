@@ -1,0 +1,33 @@
+# Rails standard
+/.bundle
+/log/*
+/tmp/*
+/vendor/bundle
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/public/system
+/public/uploads
+
+# ActiveStorage uploaded files
+/storage/*
+!/storage/.keep
+
+# Ignore node_modules if you use jsbundling
+/node_modules
+
+# Ignore yarn, npm, esbuild, vite, etc.
+/yarn-error.log
+/build
+.byebug_history
+
+# Ignore credentials and secrets
+/config/credentials.yml.enc
+/config/master.key
+.env
+.env.local
+.env.*.local
+
+# Ignore Mac / Linux / Windows files
+.DS_Store
+Thumbs.db
+
