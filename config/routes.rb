@@ -15,9 +15,10 @@ Rails.application.routes.draw do
   # Defines the root path route ("/")
   # root "posts#index"
 Rails.application.routes.draw do
-  root "album#index"
-  get "upload", to: "photos#new"
-  resources :photos, only: [:create]
+	root "album#index"
+	get "upload", to: "photos#new"
+	get "photos/latest", to: "photos#latest"
+	resources :photos, only: [:create]
 end
 
 end
